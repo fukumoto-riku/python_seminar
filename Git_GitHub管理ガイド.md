@@ -29,7 +29,7 @@
 ## 1. ターミナルでこのディレクトリに移動する
 
 ```bash
-cd "/Users/fu-riku/Library/CloudStorage/GoogleDrive-fukumoto.riku.fr7@g.ext.naist.jp/マイドライブ/MI_Lab_cloud/python_seminar"
+cd "/Users/fu-riku/Library/CloudStorage/GoogleDrive-r00150209@gmail.com/マイドライブ/MI_Lab_cloud/python_seminar"
 ```
 
 現在地を確認します。
@@ -393,7 +393,7 @@ git remote -v
 実行前に、GitHub で空の `python_seminar` リポジトリを作成してください。
 
 ```bash
-cd "/Users/fu-riku/Library/CloudStorage/GoogleDrive-fukumoto.riku.fr7@g.ext.naist.jp/マイドライブ/MI_Lab_cloud/python_seminar"
+cd "/Users/fu-riku/Library/CloudStorage/GoogleDrive-r00150209@gmail.com/マイドライブ/MI_Lab_cloud/python_seminar"
 
 # 内側の Git 履歴を削除する場合のみ
 rm -rf "第2回/lesson_2/.git"
